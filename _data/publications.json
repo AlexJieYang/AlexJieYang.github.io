@@ -3,7 +3,7 @@
     "id": "pub-01",
     "year": 2026,
     "type": "journal",
-    "kind": "Journal article",
+    "kind": "Feature article",
     "language": "English",
     "authors": "Yang, A. J.*, Freeman, R. B., & Deng, S.*",
     "title": "Scientific team structures behind FDA-approved drugs",
@@ -50,7 +50,7 @@
     "type": "journal",
     "kind": "Letter",
     "language": "English",
-    "authors": "Yang, A. J.*, Freeman, R. B., & Deng, S",
+    "authors": "Yang, A. J.*, Freeman, R. B., & Deng, S.",
     "title": "SAFE Act hinders US-China collaboration",
     "reference": "Science, 390(6777), 991",
     "doi": "10.1126/science.aed7998",
@@ -188,7 +188,7 @@
     "type": "journal",
     "kind": "Journal article",
     "language": "English",
-    "authors": "Yang, A. J., Shi Y., Wang F., Song X., & Deng, S.*",
+    "authors": "Yang, A. J., Shi, Y., Wang, F., Song, X., & Deng, S.*",
     "title": "Distant but bridgeable: how geographic and cognitive distance jointly shape interdisciplinary knowledge production",
     "reference": "Journal of Informetrics, 20(3), 101840",
     "doi": "10.1016/j.joi.2026.101840",
@@ -203,7 +203,7 @@
     "type": "journal",
     "kind": "Journal article",
     "language": "English",
-    "authors": "Yang, A. J.*, Zhang, Y., Wang, Z., Wang, H., & Deng, S*",
+    "authors": "Yang, A. J.*, Zhang, Y., Wang, Z., Wang, H., & Deng, S.*",
     "title": "Quantifying delayed recognition of scientists",
     "reference": "Journal of Informetrics, 19(3), 101688",
     "doi": "10.1016/j.joi.2025.101688",
@@ -279,7 +279,7 @@
     "type": "journal",
     "kind": "Journal article",
     "language": "English",
-    "authors": "Peng Z., Zhao M., Wang H., Yang, A. J.*, Deng, S.*",
+    "authors": "Peng, Z., Zhao, M., Wang, H., Yang, A. J.*, & Deng, S.*",
     "title": "Understanding prolonged retraction lag among retracted biomedical papers: an explainable machine-learning analysis",
     "reference": "Scientometrics, 131(10), 7661–7693",
     "doi": "10.1007/s11192-026-05808-6",
@@ -294,7 +294,7 @@
     "type": "journal",
     "kind": "Journal article",
     "language": "English",
-    "authors": "Yang, A. J., Zhao S. X.*, & Deng S.*",
+    "authors": "Yang, A. J., Zhao, S. X.*, & Deng, S.*",
     "title": "Standing on the shoulder of data: data-driven research boosts scientific innovation",
     "reference": "Scientometrics, 130(10), 5613–5640",
     "doi": "10.1007/s11192-025-05424-w",
@@ -339,7 +339,7 @@
     "type": "journal",
     "kind": "Journal article",
     "language": "English",
-    "authors": "Yang, A. J., Peng, Z., Hu, H., & Deng, S",
+    "authors": "Yang, A. J., Peng, Z., Hu, H., & Deng, S.*",
     "title": "Cognitive distance in scientific teams and innovative research outcomes",
     "reference": "Journal of Information Science. Advance online publication",
     "doi": "10.1177/01655515261498142",
@@ -429,7 +429,7 @@
     "type": "journal",
     "kind": "Journal article",
     "language": "English",
-    "authors": "Yang, A. J.*, Deng, S*",
+    "authors": "Yang, A. J.*, & Deng, S.*",
     "title": "Dynamic patterns of the disruptive and consolidating knowledge flows in Nobel-winning scientific breakthroughs",
     "reference": "Quantitative Science Studies, 5(4), 1070–1086",
     "doi": "10.1162/qss_a_00323",
@@ -459,7 +459,7 @@
     "type": "journal",
     "kind": "Journal article",
     "language": "English",
-    "authors": "Yang, A. J., Wang, F., Shi, Y., Zhang, Y., Wang, H., & Deng, S*",
+    "authors": "Yang, A. J., Wang, F., Shi, Y., Zhang, Y., Wang, H., & Deng, S.*",
     "title": "Beyond surface correlations: Reference behavior mediates the disruptiveness-citation relationship",
     "reference": "Journal of Data and Information Science, 10(3), 7–31",
     "doi": "10.2478/jdis-2025-0029",
@@ -492,10 +492,11 @@
     "authors": "杨杰, 柳美君, 步一, 赵星, 邓三鸿*",
     "title": "组合新颖性和学科新颖性能否提升论文的技术影响？基于直接和间接技术影响力的双重视角",
     "reference": "情报学报, 2025, 44(3): 325-338",
-    "citation": "杨杰, 柳美君, 步一, 赵星, 邓三鸿. 组合新颖性和学科新颖性能否提升论文的技术影响？基于直接和间接技术影响力的双重视角[J]. 情报学报, 2025, 44(3): 325-338.",
+    "citation": "杨杰, 柳美君, 步一, 赵星, 邓三鸿. 组合新颖性和学科新颖性能否提升论文的技术影响？基于直接和间接技术影响力的双重视角[J]. 情报学报, 2025, 44(3): 325-338. https://doi.org/10.3772/j.issn.1000-0135.2025.03.006",
     "url": "",
-    "bibtex": "@article{pub33_2025,\n  author = {{杨杰} and {柳美君} and {步一} and {赵星} and {邓三鸿}},\n  title = {{组合新颖性和学科新颖性能否提升论文的技术影响？基于直接和间接技术影响力的双重视角}},\n  journal = {情报学报},\n  year = {2025},\n  volume = {44},\n  number = {3},\n  pages = {325--338}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_QBXB_%E6%96%B0%E9%A2%96%E6%80%A7%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%BD%B1%E5%93%8D.pdf"
+    "bibtex": "@article{pub33_2025,\n  author = {{杨杰} and {柳美君} and {步一} and {赵星} and {邓三鸿}},\n  title = {{组合新颖性和学科新颖性能否提升论文的技术影响？基于直接和间接技术影响力的双重视角}},\n  journal = {情报学报},\n  year = {2025},\n  volume = {44},\n  number = {3},\n  pages = {325--338},\n  doi = {10.3772/j.issn.1000-0135.2025.03.006},\n  url = {https://doi.org/10.3772/j.issn.1000-0135.2025.03.006}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_QBXB_%E6%96%B0%E9%A2%96%E6%80%A7%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%BD%B1%E5%93%8D.pdf",
+    "doi": "10.3772/j.issn.1000-0135.2025.03.006"
   },
   {
     "id": "pub-34",
@@ -506,10 +507,11 @@
     "authors": "杨杰, 王左戎, 邓三鸿*, 王昊, 章学周",
     "title": "基于参考文献的论文跨学科性、跨时域性及其影响力研究",
     "reference": "情报学报, 2024, 43(9): 1003-1014",
-    "citation": "杨杰, 王左戎, 邓三鸿, 王昊, 章学周. 基于参考文献的论文跨学科性、跨时域性及其影响力研究[J]. 情报学报, 2024, 43(9): 1003-1014.",
+    "citation": "杨杰, 王左戎, 邓三鸿, 王昊, 章学周. 基于参考文献的论文跨学科性、跨时域性及其影响力研究[J]. 情报学报, 2024, 43(9): 1003-1014. https://doi.org/10.3772/j.issn.1000-0135.2024.09.001",
     "url": "",
-    "bibtex": "@article{pub34_2024,\n  author = {{杨杰} and {王左戎} and {邓三鸿} and {王昊} and {章学周}},\n  title = {{基于参考文献的论文跨学科性、跨时域性及其影响力研究}},\n  journal = {情报学报},\n  year = {2024},\n  volume = {43},\n  number = {9},\n  pages = {1003--1014}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2024/main/2024_QBXB_%E8%B7%A8%E5%AD%A6%E7%A7%91%E8%B7%A8%E6%97%B6%E5%9F%9F%E5%BD%B1%E5%93%8D.pdf"
+    "bibtex": "@article{pub34_2024,\n  author = {{杨杰} and {王左戎} and {邓三鸿} and {王昊} and {章学周}},\n  title = {{基于参考文献的论文跨学科性、跨时域性及其影响力研究}},\n  journal = {情报学报},\n  year = {2024},\n  volume = {43},\n  number = {9},\n  pages = {1003--1014},\n  doi = {10.3772/j.issn.1000-0135.2024.09.001},\n  url = {https://doi.org/10.3772/j.issn.1000-0135.2024.09.001}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2024/main/2024_QBXB_%E8%B7%A8%E5%AD%A6%E7%A7%91%E8%B7%A8%E6%97%B6%E5%9F%9F%E5%BD%B1%E5%93%8D.pdf",
+    "doi": "10.3772/j.issn.1000-0135.2024.09.001"
   },
   {
     "id": "pub-35",
@@ -520,10 +522,11 @@
     "authors": "杨杰, 邓三鸿*, 王昊",
     "title": "科学研究的颠覆性创新测度——相对颠覆性指数",
     "reference": "情报学报, 2023, 42(9): 1052-1064",
-    "citation": "杨杰, 邓三鸿, 王昊. 科学研究的颠覆性创新测度——相对颠覆性指数[J]. 情报学报, 2023, 42(9): 1052-1064.",
+    "citation": "杨杰, 邓三鸿, 王昊. 科学研究的颠覆性创新测度——相对颠覆性指数[J]. 情报学报, 2023, 42(9): 1052-1064. https://doi.org/10.3772/j.issn.1000-0135.2023.09.005",
     "url": "",
-    "bibtex": "@article{pub35_2023,\n  author = {{杨杰} and {邓三鸿} and {王昊}},\n  title = {{科学研究的颠覆性创新测度——相对颠覆性指数}},\n  journal = {情报学报},\n  year = {2023},\n  volume = {42},\n  number = {9},\n  pages = {1052--1064}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2023/main/2023_QBXB_%E7%9B%B8%E5%AF%B9%E9%A2%A0%E8%A6%86%E6%80%A7%E6%8C%87%E6%95%B0.pdf"
+    "bibtex": "@article{pub35_2023,\n  author = {{杨杰} and {邓三鸿} and {王昊}},\n  title = {{科学研究的颠覆性创新测度——相对颠覆性指数}},\n  journal = {情报学报},\n  year = {2023},\n  volume = {42},\n  number = {9},\n  pages = {1052--1064},\n  doi = {10.3772/j.issn.1000-0135.2023.09.005},\n  url = {https://doi.org/10.3772/j.issn.1000-0135.2023.09.005}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2023/main/2023_QBXB_%E7%9B%B8%E5%AF%B9%E9%A2%A0%E8%A6%86%E6%80%A7%E6%8C%87%E6%95%B0.pdf",
+    "doi": "10.3772/j.issn.1000-0135.2023.09.005"
   },
   {
     "id": "pub-36",
@@ -534,10 +537,11 @@
     "authors": "杨杰, 孔嘉, 张艺炜, 王昊, 邓三鸿*",
     "title": "融合论文颠覆性与巩固性的学者二元影响力测度",
     "reference": "情报学报, 2023, 42(12): 1412-1423",
-    "citation": "杨杰, 孔嘉, 张艺炜, 王昊, 邓三鸿. 融合论文颠覆性与巩固性的学者二元影响力测度[J]. 情报学报, 2023, 42(12): 1412-1423.",
+    "citation": "杨杰, 孔嘉, 张艺炜, 王昊, 邓三鸿. 融合论文颠覆性与巩固性的学者二元影响力测度[J]. 情报学报, 2023, 42(12): 1412-1423. https://doi.org/10.3772/j.issn.1000-0135.2023.12.002",
     "url": "",
-    "bibtex": "@article{pub36_2023,\n  author = {{杨杰} and {孔嘉} and {张艺炜} and {王昊} and {邓三鸿}},\n  title = {{融合论文颠覆性与巩固性的学者二元影响力测度}},\n  journal = {情报学报},\n  year = {2023},\n  volume = {42},\n  number = {12},\n  pages = {1412--1423}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2023/main/2023_QBXB_%E5%AD%A6%E8%80%85%E4%BA%8C%E5%85%83%E5%BD%B1%E5%93%8D%E5%8A%9B.pdf"
+    "bibtex": "@article{pub36_2023,\n  author = {{杨杰} and {孔嘉} and {张艺炜} and {王昊} and {邓三鸿}},\n  title = {{融合论文颠覆性与巩固性的学者二元影响力测度}},\n  journal = {情报学报},\n  year = {2023},\n  volume = {42},\n  number = {12},\n  pages = {1412--1423},\n  doi = {10.3772/j.issn.1000-0135.2023.12.002},\n  url = {https://doi.org/10.3772/j.issn.1000-0135.2023.12.002}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2023/main/2023_QBXB_%E5%AD%A6%E8%80%85%E4%BA%8C%E5%85%83%E5%BD%B1%E5%93%8D%E5%8A%9B.pdf",
+    "doi": "10.3772/j.issn.1000-0135.2023.12.002"
   },
   {
     "id": "pub-37",
@@ -548,10 +552,11 @@
     "authors": "彭兆祺, 石斌, 杨杰, 邓三鸿*",
     "title": "基于XGBoost-SHAP框架的科研合作频次归因分析",
     "reference": "情报学报, 2026, 45(3): 332-349",
-    "citation": "彭兆祺, 石斌, 杨杰, 邓三鸿. 基于XGBoost-SHAP框架的科研合作频次归因分析[J]. 情报学报, 2026, 45(3): 332-349. https://qbxb.istic.ac.cn/CN/abstract/abstract995.shtml",
+    "citation": "彭兆祺, 石斌, 杨杰, 邓三鸿. 基于XGBoost-SHAP框架的科研合作频次归因分析[J]. 情报学报, 2026, 45(3): 332-349. https://doi.org/10.3772/j.issn.1000-0135.2026.03.002",
     "url": "https://qbxb.istic.ac.cn/CN/abstract/abstract995.shtml",
-    "bibtex": "@article{pub37_2026,\n  author = {{彭兆祺} and {石斌} and {杨杰} and {邓三鸿}},\n  title = {{基于XGBoost-SHAP框架的科研合作频次归因分析}},\n  journal = {情报学报},\n  year = {2026},\n  volume = {45},\n  number = {3},\n  pages = {332--349},\n  url = {https://qbxb.istic.ac.cn/CN/abstract/abstract995.shtml}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBXB_%E7%A7%91%E7%A0%94%E5%90%88%E4%BD%9C%E9%A2%91%E6%AC%A1%E5%BD%92%E5%9B%A0.pdf"
+    "bibtex": "@article{pub37_2026,\n  author = {{彭兆祺} and {石斌} and {杨杰} and {邓三鸿}},\n  title = {{基于XGBoost-SHAP框架的科研合作频次归因分析}},\n  journal = {情报学报},\n  year = {2026},\n  volume = {45},\n  number = {3},\n  pages = {332--349},\n  doi = {10.3772/j.issn.1000-0135.2026.03.002},\n  url = {https://doi.org/10.3772/j.issn.1000-0135.2026.03.002}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBXB_%E7%A7%91%E7%A0%94%E5%90%88%E4%BD%9C%E9%A2%91%E6%AC%A1%E5%BD%92%E5%9B%A0.pdf",
+    "doi": "10.3772/j.issn.1000-0135.2026.03.002"
   },
   {
     "id": "pub-38",
@@ -562,10 +567,11 @@
     "authors": "郭剑明, 杨杰, 宋欣雨, 刘倩, 邓三鸿*",
     "title": "基于单纯形的专利合作高阶拓扑结构测度及创新产出关系研究",
     "reference": "情报学报, 2026, 45(8): 1092-1105",
-    "citation": "郭剑明, 杨杰, 宋欣雨, 刘倩, 邓三鸿. 基于单纯形的专利合作高阶拓扑结构测度及创新产出关系研究[J]. 情报学报, 2026, 45(8): 1092-1105. https://qbxb.istic.ac.cn/CN/Y2026/V45/I8/1092",
+    "citation": "郭剑明, 杨杰, 宋欣雨, 刘倩, 邓三鸿. 基于单纯形的专利合作高阶拓扑结构测度及创新产出关系研究[J]. 情报学报, 2026, 45(8): 1092-1105. https://doi.org/10.3772/j.issn.1000-0135.2026.08.002",
     "url": "https://qbxb.istic.ac.cn/CN/Y2026/V45/I8/1092",
-    "bibtex": "@article{pub38_2026,\n  author = {{郭剑明} and {杨杰} and {宋欣雨} and {刘倩} and {邓三鸿}},\n  title = {{基于单纯形的专利合作高阶拓扑结构测度及创新产出关系研究}},\n  journal = {情报学报},\n  year = {2026},\n  volume = {45},\n  number = {8},\n  pages = {1092--1105},\n  url = {https://qbxb.istic.ac.cn/CN/Y2026/V45/I8/1092}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBXB_%E4%B8%93%E5%88%A9%E5%90%88%E4%BD%9C%E9%AB%98%E9%98%B6%E6%8B%93%E6%89%91.pdf"
+    "bibtex": "@article{pub38_2026,\n  author = {{郭剑明} and {杨杰} and {宋欣雨} and {刘倩} and {邓三鸿}},\n  title = {{基于单纯形的专利合作高阶拓扑结构测度及创新产出关系研究}},\n  journal = {情报学报},\n  year = {2026},\n  volume = {45},\n  number = {8},\n  pages = {1092--1105},\n  doi = {10.3772/j.issn.1000-0135.2026.08.002},\n  url = {https://doi.org/10.3772/j.issn.1000-0135.2026.08.002}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBXB_%E4%B8%93%E5%88%A9%E5%90%88%E4%BD%9C%E9%AB%98%E9%98%B6%E6%8B%93%E6%89%91.pdf",
+    "doi": "10.3772/j.issn.1000-0135.2026.08.002"
   },
   {
     "id": "pub-39",
@@ -576,10 +582,11 @@
     "authors": "柳美君, 杨杰, 杨斯杰, 闵超*",
     "title": "中国与“一带一路”沿线国家的科技人才流动研究",
     "reference": "科学学研究, 2025, 43(3): 488-506",
-    "citation": "柳美君, 杨杰, 杨斯杰, 闵超. 中国与“一带一路”沿线国家的科技人才流动研究[J]. 科学学研究, 2025, 43(3): 488-506.",
+    "citation": "柳美君, 杨杰, 杨斯杰, 闵超. 中国与“一带一路”沿线国家的科技人才流动研究[J]. 科学学研究, 2025, 43(3): 488-506. https://doi.org/10.16192/j.cnki.1003-2053.20240417.001",
     "url": "",
-    "bibtex": "@article{pub39_2025,\n  author = {{柳美君} and {杨杰} and {杨斯杰} and {闵超}},\n  title = {{中国与“一带一路”沿线国家的科技人才流动研究}},\n  journal = {科学学研究},\n  year = {2025},\n  volume = {43},\n  number = {3},\n  pages = {488--506}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_KXXYJ_%E4%B8%80%E5%B8%A6%E4%B8%80%E8%B7%AF%E4%BA%BA%E6%89%8D%E6%B5%81%E5%8A%A8.pdf"
+    "bibtex": "@article{pub39_2025,\n  author = {{柳美君} and {杨杰} and {杨斯杰} and {闵超}},\n  title = {{中国与“一带一路”沿线国家的科技人才流动研究}},\n  journal = {科学学研究},\n  year = {2025},\n  volume = {43},\n  number = {3},\n  pages = {488--506},\n  doi = {10.16192/j.cnki.1003-2053.20240417.001},\n  url = {https://doi.org/10.16192/j.cnki.1003-2053.20240417.001}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_KXXYJ_%E4%B8%80%E5%B8%A6%E4%B8%80%E8%B7%AF%E4%BA%BA%E6%89%8D%E6%B5%81%E5%8A%A8.pdf",
+    "doi": "10.16192/j.cnki.1003-2053.20240417.001"
   },
   {
     "id": "pub-40",
@@ -590,10 +597,11 @@
     "authors": "柳美君, 杨杰, 石静, 步一*",
     "title": "中国内地科技人才跨境流动网络多样性与互惠性",
     "reference": "科学学研究, 2025, 43(9): 1924-1937",
-    "citation": "柳美君, 杨杰, 石静, 步一. 中国内地科技人才跨境流动网络多样性与互惠性[J]. 科学学研究, 2025, 43(9): 1924-1937.",
+    "citation": "柳美君, 杨杰, 石静, 步一. 中国内地科技人才跨境流动网络多样性与互惠性[J]. 科学学研究, 2025, 43(9): 1924-1937. https://doi.org/10.16192/j.cnki.1003-2053.20240725.002",
     "url": "",
-    "bibtex": "@article{pub40_2025,\n  author = {{柳美君} and {杨杰} and {石静} and {步一}},\n  title = {{中国内地科技人才跨境流动网络多样性与互惠性}},\n  journal = {科学学研究},\n  year = {2025},\n  volume = {43},\n  number = {9},\n  pages = {1924--1937}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_KXXYJ_%E4%BA%BA%E6%89%8D%E8%B7%A8%E5%A2%83%E6%B5%81%E5%8A%A8%E7%BD%91%E7%BB%9C.pdf"
+    "bibtex": "@article{pub40_2025,\n  author = {{柳美君} and {杨杰} and {石静} and {步一}},\n  title = {{中国内地科技人才跨境流动网络多样性与互惠性}},\n  journal = {科学学研究},\n  year = {2025},\n  volume = {43},\n  number = {9},\n  pages = {1924--1937},\n  doi = {10.16192/j.cnki.1003-2053.20240725.002},\n  url = {https://doi.org/10.16192/j.cnki.1003-2053.20240725.002}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_KXXYJ_%E4%BA%BA%E6%89%8D%E8%B7%A8%E5%A2%83%E6%B5%81%E5%8A%A8%E7%BD%91%E7%BB%9C.pdf",
+    "doi": "10.16192/j.cnki.1003-2053.20240725.002"
   },
   {
     "id": "pub-41",
@@ -604,10 +612,11 @@
     "authors": "杨杰, 吴琳伟, 邓三鸿*",
     "title": "颠覆性技术视角下科技伦理的敏捷治理框架探讨",
     "reference": "中国科学基金, 2023, 37(3): 378-386",
-    "citation": "杨杰, 吴琳伟, 邓三鸿. 颠覆性技术视角下科技伦理的敏捷治理框架探讨[J]. 中国科学基金, 2023, 37(3): 378-386.",
+    "citation": "杨杰, 吴琳伟, 邓三鸿. 颠覆性技术视角下科技伦理的敏捷治理框架探讨[J]. 中国科学基金, 2023, 37(3): 378-386. https://doi.org/10.16262/j.cnki.1000-8217.2023.03.005",
     "url": "",
-    "bibtex": "@article{pub41_2023,\n  author = {{杨杰} and {吴琳伟} and {邓三鸿}},\n  title = {{颠覆性技术视角下科技伦理的敏捷治理框架探讨}},\n  journal = {中国科学基金},\n  year = {2023},\n  volume = {37},\n  number = {3},\n  pages = {378--386}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2023/main/2023_ZGKXJJ_%E7%A7%91%E6%8A%80%E4%BC%A6%E7%90%86%E6%95%8F%E6%8D%B7%E6%B2%BB%E7%90%86.pdf"
+    "bibtex": "@article{pub41_2023,\n  author = {{杨杰} and {吴琳伟} and {邓三鸿}},\n  title = {{颠覆性技术视角下科技伦理的敏捷治理框架探讨}},\n  journal = {中国科学基金},\n  year = {2023},\n  volume = {37},\n  number = {3},\n  pages = {378--386},\n  doi = {10.16262/j.cnki.1000-8217.2023.03.005},\n  url = {https://doi.org/10.16262/j.cnki.1000-8217.2023.03.005}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2023/main/2023_ZGKXJJ_%E7%A7%91%E6%8A%80%E4%BC%A6%E7%90%86%E6%95%8F%E6%8D%B7%E6%B2%BB%E7%90%86.pdf",
+    "doi": "10.16262/j.cnki.1000-8217.2023.03.005"
   },
   {
     "id": "pub-42",
@@ -618,10 +627,11 @@
     "authors": "杨杰*, 赵星",
     "title": "大数据专业培养内容的主题分析及对图情档学科的启示",
     "reference": "图书情报工作, 2022, 66(2): 109-116",
-    "citation": "杨杰, 赵星. 大数据专业培养内容的主题分析及对图情档学科的启示[J]. 图书情报工作, 2022, 66(2): 109-116.",
+    "citation": "杨杰, 赵星. 大数据专业培养内容的主题分析及对图情档学科的启示[J]. 图书情报工作, 2022, 66(2): 109-116. https://doi.org/10.13266/j.issn.0252-3116.2022.02.012",
     "url": "",
-    "bibtex": "@article{pub42_2022,\n  author = {{杨杰} and {赵星}},\n  title = {{大数据专业培养内容的主题分析及对图情档学科的启示}},\n  journal = {图书情报工作},\n  year = {2022},\n  volume = {66},\n  number = {2},\n  pages = {109--116}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2023/main/2022_TSQBGZ_%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%9F%B9%E5%85%BB%E4%B8%BB%E9%A2%98.pdf"
+    "bibtex": "@article{pub42_2022,\n  author = {{杨杰} and {赵星}},\n  title = {{大数据专业培养内容的主题分析及对图情档学科的启示}},\n  journal = {图书情报工作},\n  year = {2022},\n  volume = {66},\n  number = {2},\n  pages = {109--116},\n  doi = {10.13266/j.issn.0252-3116.2022.02.012},\n  url = {https://doi.org/10.13266/j.issn.0252-3116.2022.02.012}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2023/main/2022_TSQBGZ_%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%9F%B9%E5%85%BB%E4%B8%BB%E9%A2%98.pdf",
+    "doi": "10.13266/j.issn.0252-3116.2022.02.012"
   },
   {
     "id": "pub-43",
@@ -647,10 +657,11 @@
     "authors": "闫晓慧, 杨杰, 杨文霞, 王昊, 邓三鸿*",
     "title": "学者合作网络外部影响力与学术成就的关系研究",
     "reference": "图书情报工作, 2025, 69(2): 96-107",
-    "citation": "闫晓慧, 杨杰, 杨文霞, 王昊, 邓三鸿. 学者合作网络外部影响力与学术成就的关系研究[J]. 图书情报工作, 2025, 69(2): 96-107.",
+    "citation": "闫晓慧, 杨杰, 杨文霞, 王昊, 邓三鸿. 学者合作网络外部影响力与学术成就的关系研究[J]. 图书情报工作, 2025, 69(2): 96-107. https://doi.org/10.13266/j.issn.0252-3116.2025.02.009",
     "url": "",
-    "bibtex": "@article{pub44_2025,\n  author = {{闫晓慧} and {杨杰} and {杨文霞} and {王昊} and {邓三鸿}},\n  title = {{学者合作网络外部影响力与学术成就的关系研究}},\n  journal = {图书情报工作},\n  year = {2025},\n  volume = {69},\n  number = {2},\n  pages = {96--107}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_TSQBGZ_%E5%90%88%E4%BD%9C%E7%BD%91%E7%BB%9C%E4%B8%8E%E5%AD%A6%E6%9C%AF%E6%88%90%E5%B0%B1.pdf"
+    "bibtex": "@article{pub44_2025,\n  author = {{闫晓慧} and {杨杰} and {杨文霞} and {王昊} and {邓三鸿}},\n  title = {{学者合作网络外部影响力与学术成就的关系研究}},\n  journal = {图书情报工作},\n  year = {2025},\n  volume = {69},\n  number = {2},\n  pages = {96--107},\n  doi = {10.13266/j.issn.0252-3116.2025.02.009},\n  url = {https://doi.org/10.13266/j.issn.0252-3116.2025.02.009}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_TSQBGZ_%E5%90%88%E4%BD%9C%E7%BD%91%E7%BB%9C%E4%B8%8E%E5%AD%A6%E6%9C%AF%E6%88%90%E5%B0%B1.pdf",
+    "doi": "10.13266/j.issn.0252-3116.2025.02.009"
   },
   {
     "id": "pub-45",
@@ -661,10 +672,11 @@
     "authors": "胡乐天, 杨杰, 王凡铭, 邓三鸿*",
     "title": "大语言模型在学术写作中的渗透程度及其结构特征——基于群体文本词汇分布的测度框架",
     "reference": "图书情报知识, 2026, 43(4): 28-42",
-    "citation": "胡乐天, 杨杰, 王凡铭, 邓三鸿. 大语言模型在学术写作中的渗透程度及其结构特征——基于群体文本词汇分布的测度框架[J]. 图书情报知识, 2026, 43(4): 28-42.",
+    "citation": "胡乐天, 杨杰, 王凡铭, 邓三鸿. 大语言模型在学术写作中的渗透程度及其结构特征——基于群体文本词汇分布的测度框架[J]. 图书情报知识, 2026, 43(4): 28-42. https://doi.org/10.13366/j.dik.2026.04.028",
     "url": "",
-    "bibtex": "@article{pub45_2026,\n  author = {{胡乐天} and {杨杰} and {王凡铭} and {邓三鸿}},\n  title = {{大语言模型在学术写作中的渗透程度及其结构特征——基于群体文本词汇分布的测度框架}},\n  journal = {图书情报知识},\n  year = {2026},\n  volume = {43},\n  number = {4},\n  pages = {28--42}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_TSQBZS_%E5%AD%A6%E6%9C%AF%E5%86%99%E4%BD%9C%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%B8%97%E9%80%8F.pdf"
+    "bibtex": "@article{pub45_2026,\n  author = {{胡乐天} and {杨杰} and {王凡铭} and {邓三鸿}},\n  title = {{大语言模型在学术写作中的渗透程度及其结构特征——基于群体文本词汇分布的测度框架}},\n  journal = {图书情报知识},\n  year = {2026},\n  volume = {43},\n  number = {4},\n  pages = {28--42},\n  doi = {10.13366/j.dik.2026.04.028},\n  url = {https://doi.org/10.13366/j.dik.2026.04.028}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_TSQBZS_%E5%AD%A6%E6%9C%AF%E5%86%99%E4%BD%9C%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%B8%97%E9%80%8F.pdf",
+    "doi": "10.13366/j.dik.2026.04.028"
   },
   {
     "id": "pub-46",
@@ -675,10 +687,11 @@
     "authors": "巩洪村, 邓三鸿*, 杨杰, 孔嘉, 曹高辉",
     "title": "组态视角下Y世代移动数字过度使用的影响因素研究",
     "reference": "图书情报知识, 2024, 41(5): 128-137,149",
-    "citation": "巩洪村, 邓三鸿, 杨杰, 孔嘉, 曹高辉. 组态视角下Y世代移动数字过度使用的影响因素研究[J]. 图书情报知识, 2024, 41(5): 128-137,149.",
+    "citation": "巩洪村, 邓三鸿, 杨杰, 孔嘉, 曹高辉. 组态视角下Y世代移动数字过度使用的影响因素研究[J]. 图书情报知识, 2024, 41(5): 128-137,149. https://doi.org/10.13366/j.dik.2024.05.128",
     "url": "",
-    "bibtex": "@article{pub46_2024,\n  author = {{巩洪村} and {邓三鸿} and {杨杰} and {孔嘉} and {曹高辉}},\n  title = {{组态视角下Y世代移动数字过度使用的影响因素研究}},\n  journal = {图书情报知识},\n  year = {2024},\n  volume = {41},\n  number = {5},\n  pages = {128--137,149}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2024/main/2024_TSQBZS_Y%E4%B8%96%E4%BB%A3%E6%95%B0%E5%AD%97%E8%BF%87%E5%BA%A6%E4%BD%BF%E7%94%A8.pdf"
+    "bibtex": "@article{pub46_2024,\n  author = {{巩洪村} and {邓三鸿} and {杨杰} and {孔嘉} and {曹高辉}},\n  title = {{组态视角下Y世代移动数字过度使用的影响因素研究}},\n  journal = {图书情报知识},\n  year = {2024},\n  volume = {41},\n  number = {5},\n  pages = {128--137,149},\n  doi = {10.13366/j.dik.2024.05.128},\n  url = {https://doi.org/10.13366/j.dik.2024.05.128}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2024/main/2024_TSQBZS_Y%E4%B8%96%E4%BB%A3%E6%95%B0%E5%AD%97%E8%BF%87%E5%BA%A6%E4%BD%BF%E7%94%A8.pdf",
+    "doi": "10.13366/j.dik.2024.05.128"
   },
   {
     "id": "pub-47",
@@ -733,10 +746,11 @@
     "authors": "张琪, 马瑞敏, 杨杰, 王左戎, 邓三鸿*",
     "title": "融合颠覆性与巩固性引文特征识别领域突破性论文——基于可解释性机器学习方法",
     "reference": "情报理论与实践, 2026, 49(2):126-133+81",
-    "citation": "张琪, 马瑞敏, 杨杰, 王左戎, 邓三鸿. 融合颠覆性与巩固性引文特征识别领域突破性论文——基于可解释性机器学习方法[J]. 情报理论与实践, 2026, 49(2):126-133+81.",
+    "citation": "张琪, 马瑞敏, 杨杰, 王左戎, 邓三鸿. 融合颠覆性与巩固性引文特征识别领域突破性论文——基于可解释性机器学习方法[J]. 情报理论与实践, 2026, 49(2):126-133+81. https://doi.org/10.16353/j.cnki.1000-7490.2026.02.014",
     "url": "",
-    "bibtex": "@article{pub50_2026,\n  author = {{张琪} and {马瑞敏} and {杨杰} and {王左戎} and {邓三鸿}},\n  title = {{融合颠覆性与巩固性引文特征识别领域突破性论文——基于可解释性机器学习方法}},\n  journal = {情报理论与实践},\n  year = {2026},\n  volume = {49},\n  number = {2},\n  pages = {126--133,81}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBLLYSJ_%E9%A2%86%E5%9F%9F%E7%AA%81%E7%A0%B4%E6%80%A7%E8%AE%BA%E6%96%87%E8%AF%86%E5%88%AB.pdf"
+    "bibtex": "@article{pub50_2026,\n  author = {{张琪} and {马瑞敏} and {杨杰} and {王左戎} and {邓三鸿}},\n  title = {{融合颠覆性与巩固性引文特征识别领域突破性论文——基于可解释性机器学习方法}},\n  journal = {情报理论与实践},\n  year = {2026},\n  volume = {49},\n  number = {2},\n  pages = {126--133,81},\n  doi = {10.16353/j.cnki.1000-7490.2026.02.014},\n  url = {https://doi.org/10.16353/j.cnki.1000-7490.2026.02.014}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBLLYSJ_%E9%A2%86%E5%9F%9F%E7%AA%81%E7%A0%B4%E6%80%A7%E8%AE%BA%E6%96%87%E8%AF%86%E5%88%AB.pdf",
+    "doi": "10.16353/j.cnki.1000-7490.2026.02.014"
   },
   {
     "id": "pub-51",
@@ -747,10 +761,11 @@
     "authors": "郭剑明, 杨杰, 方静, 邓三鸿*",
     "title": "基于高阶网络结构的核心专利识别方法研究",
     "reference": "情报理论与实践, 2026, 49(1):106-114+149",
-    "citation": "郭剑明, 杨杰, 方静, 邓三鸿. 基于高阶网络结构的核心专利识别方法研究[J]. 情报理论与实践, 2026, 49(1):106-114+149.",
+    "citation": "郭剑明, 杨杰, 方静, 邓三鸿. 基于高阶网络结构的核心专利识别方法研究[J]. 情报理论与实践, 2026, 49(1):106-114+149. https://doi.org/10.16353/j.cnki.1000-7490.2026.01.013",
     "url": "",
-    "bibtex": "@article{pub51_2026,\n  author = {{郭剑明} and {杨杰} and {方静} and {邓三鸿}},\n  title = {{基于高阶网络结构的核心专利识别方法研究}},\n  journal = {情报理论与实践},\n  year = {2026},\n  volume = {49},\n  number = {1},\n  pages = {106--114,149}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBLLYSJ_%E9%AB%98%E9%98%B6%E7%BD%91%E7%BB%9C%E6%A0%B8%E5%BF%83%E4%B8%93%E5%88%A9.pdf"
+    "bibtex": "@article{pub51_2026,\n  author = {{郭剑明} and {杨杰} and {方静} and {邓三鸿}},\n  title = {{基于高阶网络结构的核心专利识别方法研究}},\n  journal = {情报理论与实践},\n  year = {2026},\n  volume = {49},\n  number = {1},\n  pages = {106--114,149},\n  doi = {10.16353/j.cnki.1000-7490.2026.01.013},\n  url = {https://doi.org/10.16353/j.cnki.1000-7490.2026.01.013}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBLLYSJ_%E9%AB%98%E9%98%B6%E7%BD%91%E7%BB%9C%E6%A0%B8%E5%BF%83%E4%B8%93%E5%88%A9.pdf",
+    "doi": "10.16353/j.cnki.1000-7490.2026.01.013"
   },
   {
     "id": "pub-52",
@@ -761,10 +776,11 @@
     "authors": "赵志洋, 杨杰, 吴娜, 王昊, 邓三鸿*",
     "title": "专利颠覆性潜力识别的双维融合框架：以新型储能技术为例",
     "reference": "情报理论与实践, 2026: 1-13",
-    "citation": "赵志洋, 杨杰, 吴娜, 王昊, 邓三鸿. 专利颠覆性潜力识别的双维融合框架：以新型储能技术为例[J/OL]. 情报理论与实践, 2026: 1-13.",
-    "url": "",
-    "bibtex": "@article{pub52_2026,\n  author = {{赵志洋} and {杨杰} and {吴娜} and {王昊} and {邓三鸿}},\n  title = {{专利颠覆性潜力识别的双维融合框架：以新型储能技术为例}},\n  journal = {情报理论与实践},\n  year = {2026}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBLLYSJ_%E4%B8%93%E5%88%A9%E9%A2%A0%E8%A6%86%E6%BD%9C%E5%8A%9B%E8%AF%86%E5%88%AB.pdf"
+    "citation": "赵志洋, 杨杰, 吴娜, 王昊, 邓三鸿. 专利颠覆性潜力识别的双维融合框架：以新型储能技术为例[J/OL]. 情报理论与实践, 2026: 1-13. https://link.cnki.net/urlid/11.1762.G3.20260708.1127.004",
+    "url": "https://link.cnki.net/urlid/11.1762.G3.20260708.1127.004",
+    "bibtex": "@article{pub52_2026,\n  author = {{赵志洋} and {杨杰} and {吴娜} and {王昊} and {邓三鸿}},\n  title = {{专利颠覆性潜力识别的双维融合框架：以新型储能技术为例}},\n  journal = {情报理论与实践},\n  year = {2026},\n  pages = {1--13},\n  url = {https://link.cnki.net/urlid/11.1762.G3.20260708.1127.004},\n  note = {Advance online publication, 2026-07-08}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBLLYSJ_%E4%B8%93%E5%88%A9%E9%A2%A0%E8%A6%86%E6%BD%9C%E5%8A%9B%E8%AF%86%E5%88%AB.pdf",
+    "status": "Advance online publication"
   },
   {
     "id": "pub-53",
@@ -774,11 +790,12 @@
     "language": "Chinese",
     "authors": "张逸勤, 杨杰, 宋欣雨, 邓三鸿*, 赵星",
     "title": "基于代表作的科学家学术影响力评价模式研究——以诺贝尔奖得主为例",
-    "reference": "情报理论与实践, 2025",
-    "citation": "张逸勤, 杨杰, 宋欣雨, 邓三鸿, 赵星. 基于代表作的科学家学术影响力评价模式研究——以诺贝尔奖得主为例[J]. 情报理论与实践, 2025.",
+    "reference": "情报理论与实践, 2025, 48(6): 61-68",
+    "citation": "张逸勤, 杨杰, 宋欣雨, 邓三鸿, 赵星. 基于代表作的科学家学术影响力评价模式研究——以诺贝尔奖得主为例[J]. 情报理论与实践, 2025, 48(6): 61-68. https://doi.org/10.16353/j.cnki.1000-7490.2025.06.008",
     "url": "",
-    "bibtex": "@article{pub53_2025,\n  author = {{张逸勤} and {杨杰} and {宋欣雨} and {邓三鸿} and {赵星}},\n  title = {{基于代表作的科学家学术影响力评价模式研究——以诺贝尔奖得主为例}},\n  journal = {情报理论与实践},\n  year = {2025}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_QBLLYSJ_%E4%BB%A3%E8%A1%A8%E4%BD%9C%E8%AF%84%E4%BB%B7%E6%A8%A1%E5%BC%8F.pdf"
+    "bibtex": "@article{pub53_2025,\n  author = {{张逸勤} and {杨杰} and {宋欣雨} and {邓三鸿} and {赵星}},\n  title = {{基于代表作的科学家学术影响力评价模式研究——以诺贝尔奖得主为例}},\n  journal = {情报理论与实践},\n  year = {2025},\n  volume = {48},\n  number = {6},\n  pages = {61--68},\n  doi = {10.16353/j.cnki.1000-7490.2025.06.008},\n  url = {https://doi.org/10.16353/j.cnki.1000-7490.2025.06.008}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_QBLLYSJ_%E4%BB%A3%E8%A1%A8%E4%BD%9C%E8%AF%84%E4%BB%B7%E6%A8%A1%E5%BC%8F.pdf",
+    "doi": "10.16353/j.cnki.1000-7490.2025.06.008"
   },
   {
     "id": "pub-54",
@@ -789,10 +806,11 @@
     "authors": "杨文霞, 邓三鸿*, 杨杰, 张琪, 王昊",
     "title": "基于非参数检验的文献漏引行为表现特征分析",
     "reference": "情报科学,2024,42(07):76-83",
-    "citation": "杨文霞, 邓三鸿, 杨杰, 张琪, 王昊. 基于非参数检验的文献漏引行为表现特征分析[J]. 情报科学,2024,42(07):76-83.",
+    "citation": "杨文霞, 邓三鸿, 杨杰, 张琪, 王昊. 基于非参数检验的文献漏引行为表现特征分析[J]. 情报科学,2024,42(07):76-83. https://doi.org/10.13833/j.issn.1007-7634.2024.07.009",
     "url": "",
-    "bibtex": "@article{pub54_2024,\n  author = {{杨文霞} and {邓三鸿} and {杨杰} and {张琪} and {王昊}},\n  title = {{基于非参数检验的文献漏引行为表现特征分析}},\n  journal = {情报科学},\n  year = {2024},\n  volume = {42},\n  number = {07},\n  pages = {76--83}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2024/main/2024_QBKX_%E6%96%87%E7%8C%AE%E6%BC%8F%E5%BC%95%E8%A1%8C%E4%B8%BA.pdf"
+    "bibtex": "@article{pub54_2024,\n  author = {{杨文霞} and {邓三鸿} and {杨杰} and {张琪} and {王昊}},\n  title = {{基于非参数检验的文献漏引行为表现特征分析}},\n  journal = {情报科学},\n  year = {2024},\n  volume = {42},\n  number = {07},\n  pages = {76--83},\n  doi = {10.13833/j.issn.1007-7634.2024.07.009},\n  url = {https://doi.org/10.13833/j.issn.1007-7634.2024.07.009}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2024/main/2024_QBKX_%E6%96%87%E7%8C%AE%E6%BC%8F%E5%BC%95%E8%A1%8C%E4%B8%BA.pdf",
+    "doi": "10.13833/j.issn.1007-7634.2024.07.009"
   },
   {
     "id": "pub-55",
@@ -803,10 +821,11 @@
     "authors": "邓三鸿, 杨杰, 王昊, 沈健威",
     "title": "多源异构数据视角下的学术评价:内涵、进展与展望",
     "reference": "科技情报研究, 2023, 5(04): 42-56",
-    "citation": "邓三鸿, 杨杰, 王昊, 沈健威. 多源异构数据视角下的学术评价:内涵、进展与展望[J]. 科技情报研究, 2023, 5(04): 42-56.",
+    "citation": "邓三鸿, 杨杰, 王昊, 沈健威. 多源异构数据视角下的学术评价:内涵、进展与展望[J]. 科技情报研究, 2023, 5(04): 42-56. https://doi.org/10.19809/j.cnki.kjqbyj.2023.04.004",
     "url": "",
-    "bibtex": "@article{pub55_2023,\n  author = {{邓三鸿} and {杨杰} and {王昊} and {沈健威}},\n  title = {{多源异构数据视角下的学术评价:内涵、进展与展望}},\n  journal = {科技情报研究},\n  year = {2023},\n  volume = {5},\n  number = {4},\n  pages = {42--56}\n}",
-    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2023/main/2023_KJQBYJ_%E5%A4%9A%E6%BA%90%E6%95%B0%E6%8D%AE%E5%AD%A6%E6%9C%AF%E8%AF%84%E4%BB%B7.pdf"
+    "bibtex": "@article{pub55_2023,\n  author = {{邓三鸿} and {杨杰} and {王昊} and {沈健威}},\n  title = {{多源异构数据视角下的学术评价:内涵、进展与展望}},\n  journal = {科技情报研究},\n  year = {2023},\n  volume = {5},\n  number = {4},\n  pages = {42--56},\n  doi = {10.19809/j.cnki.kjqbyj.2023.04.004},\n  url = {https://doi.org/10.19809/j.cnki.kjqbyj.2023.04.004}\n}",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2023/main/2023_KJQBYJ_%E5%A4%9A%E6%BA%90%E6%95%B0%E6%8D%AE%E5%AD%A6%E6%9C%AF%E8%AF%84%E4%BB%B7.pdf",
+    "doi": "10.19809/j.cnki.kjqbyj.2023.04.004"
   },
   {
     "id": "pub-56",
@@ -829,13 +848,13 @@
     "type": "conference",
     "kind": "Conference paper",
     "language": "English",
-    "authors": "Yang, A. J.*, Zhao S. X., Bu Y., and Deng S",
+    "authors": "Yang, A. J.*, Zhao, S. X., Bu, Y., & Deng, S.",
     "title": "Measuring Technology Diffusion Dynamics Using Patent Full-Text Data and Machine Learning",
-    "reference": "Proceedings of Joint Workshop of the 6th Extraction and Evaluation of Knowledge Entities from Scientific Document and the 4th AI + Informetrics, ISSI",
+    "reference": "Proceedings of Joint Workshop of the 6th Extraction and Evaluation of Knowledge Entities from Scientific Document and the 5th AI + Informetrics, ISSI",
     "doi": "",
-    "citation": "Yang, A. J., Zhao, S. X., Bu, Y., & Deng, S. (2025). Measuring Technology Diffusion Dynamics Using Patent Full-Text Data and Machine Learning. Proceedings of Joint Workshop of the 6th Extraction and Evaluation of Knowledge Entities from Scientific Document and the 4th AI + Informetrics, ISSI.",
+    "citation": "Yang, A. J., Zhao, S. X., Bu, Y., & Deng, S. (2025). Measuring Technology Diffusion Dynamics Using Patent Full-Text Data and Machine Learning. Proceedings of Joint Workshop of the 6th Extraction and Evaluation of Knowledge Entities from Scientific Document and the 5th AI + Informetrics, ISSI.",
     "url": "",
-    "bibtex": "@inproceedings{pub57_2025,\n  author = {Yang, A. J. and Zhao, S. X. and Bu, Y. and Deng, S.},\n  title = {{Measuring Technology Diffusion Dynamics Using Patent Full-Text Data and Machine Learning}},\n  booktitle = {Proceedings of Joint Workshop of the 6th Extraction and Evaluation of Knowledge Entities from Scientific Document and the 4th AI + Informetrics, ISSI},\n  year = {2025}\n}",
+    "bibtex": "@inproceedings{pub57_2025,\n  author = {Yang, A. J. and Zhao, S. X. and Bu, Y. and Deng, S.},\n  title = {{Measuring Technology Diffusion Dynamics Using Patent Full-Text Data and Machine Learning}},\n  booktitle = {Proceedings of Joint Workshop of the 6th Extraction and Evaluation of Knowledge Entities from Scientific Document and the 5th AI + Informetrics, ISSI},\n  year = {2025}\n}",
     "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2025/main/2025_EEKE-AI-Informetrics_PatentTechnologyDiffusion.pdf"
   },
   {
@@ -888,13 +907,13 @@
     "type": "conference",
     "kind": "Conference paper",
     "language": "English",
-    "authors": "Liu, M.*, Yang, A. J., Bu Y., & Ding Y",
+    "authors": "Liu, M., Yang, A. J., Bu, Y., Tian, Y., & Guo, L.",
     "title": "Untangling the complex pattern of international talent mobility in science",
     "reference": "The 28th International Conference on Science, Technology and Innovation Indicators (STI)",
     "doi": "",
-    "citation": "Liu, M., Yang, A. J., Bu, Y., & Ding, Y. (2024). Untangling the complex pattern of international talent mobility in science. The 28th International Conference on Science, Technology and Innovation Indicators (STI).",
+    "citation": "Liu, M., Yang, A. J., Bu, Y., Tian, Y., & Guo, L. (2024). Untangling the complex pattern of international talent mobility in science. The 28th International Conference on Science, Technology and Innovation Indicators (STI).",
     "url": "",
-    "bibtex": "@inproceedings{pub61_2024,\n  author = {Liu, M. and Yang, A. J. and Bu, Y. and Ding, Y.},\n  title = {{Untangling the complex pattern of international talent mobility in science}},\n  booktitle = {The 28th International Conference on Science, Technology and Innovation Indicators (STI)},\n  year = {2024}\n}",
+    "bibtex": "@inproceedings{pub61_2024,\n  author = {Liu, Meijun and Yang, Alex J. and Bu, Yi and Tian, Yifan and Guo, Liying},\n  title = {{Untangling the complex pattern of international talent mobility in science}},\n  booktitle = {The 28th International Conference on Science, Technology and Innovation Indicators (STI)},\n  year = {2024}\n}",
     "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2024/main/2024_STI_InternationalTalentMobility.pdf"
   },
   {
@@ -916,9 +935,9 @@
     "id": "pub-63",
     "year": 2023,
     "type": "conference",
-    "kind": "Conference paper",
+    "kind": "Conference poster",
     "language": "English",
-    "authors": "Yang, A. J., Zhao, Y., Wang, H., & Deng, S.",
+    "authors": "Yang, A. J.*, Zhao, Y., Wang, H., & Deng, S.",
     "title": "Untangle the characteristics of disruptive and consolidating citations of Nobel-winning papers",
     "reference": "Proceedings of the Association for Information Science and Technology, 60(1), 1194–1196",
     "doi": "10.1002/pra2.989",
@@ -931,9 +950,9 @@
     "id": "pub-64",
     "year": 2023,
     "type": "conference",
-    "kind": "Conference paper",
+    "kind": "Conference poster",
     "language": "English",
-    "authors": "Hu, H., Yang, A. J., Deng, S., Wang, D., Song, M., & Shen, S.",
+    "authors": "Hu, H.*, Yang, A. J., Deng, S., Wang, D., Song, M., & Shen, S.",
     "title": "A Generative Drug–Drug Interaction Triplets Extraction Framework Based on Large Language Models",
     "reference": "Proceedings of the Association for Information Science and Technology, 60(1), 980–982",
     "doi": "10.1002/pra2.918",
@@ -944,17 +963,104 @@
   },
   {
     "id": "pub-65",
-    "year": 2027,
+    "year": 2026,
     "type": "journal",
     "kind": "Journal article",
     "language": "English",
     "authors": "Guo, J., Yang, A. J.*, Zhao, Y., Wang, H., & Deng, S.*",
     "title": "Historical higher-order collaboration topology and inventor-level patent outcomes",
-    "reference": "EPJ Data Science, accepted",
-    "doi": "",
-    "citation": "Guo, J., Yang, A. J., Zhao, Y., Wang, H., & Deng, S. (2027). Historical higher-order collaboration topology and inventor-level patent outcomes. EPJ Data Science, accepted.",
-    "status": "Accepted",
+    "reference": "EPJ Data Science. Advance online publication",
+    "doi": "10.1140/epjds/s13688-026-00718-2",
+    "citation": "Guo, J., Yang, A. J., Zhao, Y., Wang, H., & Deng, S. (2026). Historical higher-order collaboration topology and inventor-level patent outcomes. EPJ Data Science. Advance online publication. https://doi.org/10.1140/epjds/s13688-026-00718-2",
+    "status": "Advance online publication",
     "url": "",
-    "bibtex": "@article{pub65_2027,\n  author = {Guo, Jianming and Yang, Alex Jie and Zhao, Yuehua and Wang, Hao and Deng, Sanhong},\n  title = {{Historical higher-order collaboration topology and inventor-level patent outcomes}},\n  journal = {EPJ Data Science},\n  year = {2027},\n  note = {Accepted}\n}"
+    "bibtex": "@article{pub65_2026,\n  author = {Guo, Jianming and Yang, Alex Jie and Zhao, Yuehua and Wang, Hao and Deng, Sanhong},\n  title = {{Historical higher-order collaboration topology and inventor-level patent outcomes}},\n  journal = {EPJ Data Science},\n  year = {2026},\n  note = {Early version of accepted article, published 2026-11-20},\n  doi = {10.1140/epjds/s13688-026-00718-2},\n  url = {https://doi.org/10.1140/epjds/s13688-026-00718-2}\n}"
+  },
+  {
+    "id": "pub-66",
+    "year": 2026,
+    "type": "journal",
+    "kind": "Journal article",
+    "language": "Chinese",
+    "authors": "吴娜, 刘倩, 王浩, 杨杰, 邓三鸿*",
+    "title": "知识图谱与Agent融合的古籍辞书知识组织与服务研究",
+    "reference": "图书馆杂志, 2026 (online 2026-10-26)",
+    "citation": "吴娜, 刘倩, 王浩, 杨杰, 邓三鸿. 知识图谱与Agent融合的古籍辞书知识组织与服务研究[J/OL]. 图书馆杂志, 2026-10-26. https://link.cnki.net/urlid/31.1108.G2.20261026.1035.006",
+    "url": "https://link.cnki.net/urlid/31.1108.G2.20261026.1035.006",
+    "bibtex": "@article{pub66_2026,\n  author = {{吴娜} and {刘倩} and {王浩} and {杨杰} and {邓三鸿}},\n  title = {{知识图谱与Agent融合的古籍辞书知识组织与服务研究}},\n  journal = {图书馆杂志},\n  year = {2026},\n  url = {https://link.cnki.net/urlid/31.1108.G2.20261026.1035.006},\n  note = {Advance online publication, 2026-10-26}\n}",
+    "status": "Advance online publication",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_TSGZZ_%E5%8F%A4%E7%B1%8D%E8%BE%9E%E4%B9%A6%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1%E4%B8%8EAgent.pdf"
+  },
+  {
+    "id": "pub-67",
+    "year": 2026,
+    "type": "journal",
+    "kind": "Journal article",
+    "language": "Chinese",
+    "authors": "郭剑明, 杨杰, 刘倩, 胡昊天, 邓三鸿*",
+    "title": "基于社区感知选择的核心专利识别研究",
+    "reference": "数据分析与知识发现, 2026 (online 2026-08-14)",
+    "citation": "郭剑明, 杨杰, 刘倩, 胡昊天, 邓三鸿. 基于社区感知选择的核心专利识别研究[J/OL]. 数据分析与知识发现, 2026-08-14. https://link.cnki.net/urlid/10.1478.g2.20260814.1007.002",
+    "url": "https://link.cnki.net/urlid/10.1478.g2.20260814.1007.002",
+    "bibtex": "@article{pub67_2026,\n  author = {{郭剑明} and {杨杰} and {刘倩} and {胡昊天} and {邓三鸿}},\n  title = {{基于社区感知选择的核心专利识别研究}},\n  journal = {数据分析与知识发现},\n  year = {2026},\n  url = {https://link.cnki.net/urlid/10.1478.g2.20260814.1007.002},\n  note = {Advance online publication, 2026-08-14}\n}",
+    "status": "Advance online publication",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_SJFXYZSFX_%E7%A4%BE%E5%8C%BA%E6%84%9F%E7%9F%A5%E6%A0%B8%E5%BF%83%E4%B8%93%E5%88%A9.pdf"
+  },
+  {
+    "id": "pub-68",
+    "year": 2026,
+    "type": "journal",
+    "kind": "Journal article",
+    "language": "Chinese",
+    "authors": "代云松, 杨杰, 刘倩, 方静, 邓三鸿*",
+    "title": "人工智能专利中新颖技术表达的后续复用与技术影响",
+    "reference": "情报理论与实践, 2026 (online 2026-11-18)",
+    "citation": "代云松, 杨杰, 刘倩, 方静, 邓三鸿. 人工智能专利中新颖技术表达的后续复用与技术影响[J/OL]. 情报理论与实践, 2026-11-18. https://link.cnki.net/urlid/11.1762.G3.20261118.1336.004",
+    "url": "https://link.cnki.net/urlid/11.1762.G3.20261118.1336.004",
+    "bibtex": "@article{pub68_2026,\n  author = {{代云松} and {杨杰} and {刘倩} and {方静} and {邓三鸿}},\n  title = {{人工智能专利中新颖技术表达的后续复用与技术影响}},\n  journal = {情报理论与实践},\n  year = {2026},\n  url = {https://link.cnki.net/urlid/11.1762.G3.20261118.1336.004},\n  note = {Advance online publication, 2026-11-18}\n}",
+    "status": "Advance online publication",
+    "pdf": "https://raw.githubusercontent.com/AlexJieYang/My-Papers-2026/main/2026_QBLLYSJ_%E6%96%B0%E9%A2%96%E6%8A%80%E6%9C%AF%E8%A1%A8%E8%BE%BE%E5%A4%8D%E7%94%A8.pdf"
+  },
+  {
+    "id": "pub-69",
+    "year": 2026,
+    "type": "journal",
+    "kind": "Journal article",
+    "language": "Chinese",
+    "authors": "张逸勤, 姚宇希, 杨杰, 邓三鸿*, 赵中竞",
+    "title": "智能时代人文数据基础设施建设：政策框架、治理逻辑与发展路径",
+    "reference": "图书情报工作, 2026",
+    "citation": "张逸勤, 姚宇希, 杨杰, 邓三鸿, 赵中竞. 智能时代人文数据基础设施建设：政策框架、治理逻辑与发展路径[J]. 图书情报工作, 2026 (已录用).",
+    "url": "",
+    "bibtex": "@article{pub69_2026,\n  author = {{张逸勤} and {姚宇希} and {杨杰} and {邓三鸿} and {赵中竞}},\n  title = {{智能时代人文数据基础设施建设：政策框架、治理逻辑与发展路径}},\n  journal = {图书情报工作},\n  year = {2026},\n  note = {Accepted}\n}",
+    "status": "Accepted"
+  },
+  {
+    "id": "pub-70",
+    "year": 2026,
+    "type": "journal",
+    "kind": "Journal article",
+    "language": "Chinese",
+    "authors": "何珊, 王左戎, 王红竹, 杨杰, 邓三鸿*",
+    "title": "知识互补视域下专利合作主体与方向的协同推荐",
+    "reference": "现代情报, 2026",
+    "citation": "何珊, 王左戎, 王红竹, 杨杰, 邓三鸿. 知识互补视域下专利合作主体与方向的协同推荐[J]. 现代情报, 2026 (已录用).",
+    "url": "",
+    "bibtex": "@article{pub70_2026,\n  author = {{何珊} and {王左戎} and {王红竹} and {杨杰} and {邓三鸿}},\n  title = {{知识互补视域下专利合作主体与方向的协同推荐}},\n  journal = {现代情报},\n  year = {2026},\n  note = {Accepted}\n}",
+    "status": "Accepted"
+  },
+  {
+    "id": "pub-71",
+    "year": 2027,
+    "type": "conference",
+    "kind": "Conference paper",
+    "language": "English",
+    "authors": "Hu, L., Yang, A. J., Zhang, Y., Zhao, Y., Wang, H., & Deng, S.",
+    "title": "Hedgehogs or Foxes? Early-Career Semantic Trajectories of Highly Accomplished Scientists",
+    "reference": "iConference 2027",
+    "citation": "Hu, L., Yang, A. J., Zhang, Y., Zhao, Y., Wang, H., & Deng, S. (2027). Hedgehogs or Foxes? Early-Career Semantic Trajectories of Highly Accomplished Scientists. iConference 2027 (accepted full paper).",
+    "status": "Accepted full paper",
+    "url": "",
+    "bibtex": "@inproceedings{pub71_2027,\n  author = {Hu, L. and Yang, A. J. and Zhang, Y. and Zhao, Y. and Wang, H. and Deng, S.},\n  title = {{Hedgehogs or Foxes? Early-Career Semantic Trajectories of Highly Accomplished Scientists}},\n  booktitle = {iConference},\n  year = {2027},\n  note = {Accepted full paper}\n}"
   }
 ]
